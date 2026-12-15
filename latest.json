@@ -1,0 +1,11 @@
+{
+  "version": "1.0.86",
+  "notes": "• Видео в плавающем окне: кнопка «В окне» или просто выйди на рабочий стол, пока видео играет, — оно продолжится в маленьком окне поверх других приложений, с паузой и следующим видео прямо на окне.\n• Новые кнопки в просмотре видео: аккуратные стеклянные круги с подписями; в маленьком окне они становятся компактнее.\n• Малахит в фокусе стал чётким: камень нарисован под размер экрана, без пикселей.\n• Окна, которые тянешь вниз, больше не мигают и двигаются плавнее.\n• Приложение открывается сразу готовым: «Музыка» не перестраивается на глазах, а фон при запуске сразу нужного цвета.\n• Графики статистики аккуратнее: пустые дни отмечены бледной чертой, над столбиками — значения, а месяц, в котором пока мало дней с задачами, показан календарём.",
+  "pub_date": "2026-12-15T19:54:17Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSK3pqQ3lPYTNBUFpnZkwrK08zLzFGeDJSeVUwbWUxYWt2TEhwYnBqUVpLV1lBSVFCYmxDcDdRWGlwelB2dzFJV3M1ZHpZNjY0RHViT1NFZ1FpSGV6cjVmTTJxZ1VoZkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY0NDE1CWZpbGU60JTQtdC90Ywg0LIg0LrQstCw0LTRgNCw0YLQtV8xLjAuODZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC44NgpOMHMxSFRpRU1Qc0R3MVRoTFpsbkNUNVRCNUFjbE1nZzczSmh3YXUxRDZlWEMzUThBc3poT0dwdFlOWG9DQytXUWEvajk5K2dWak95LzlUZG8rVWlDQT09Cg==",
+      "url": "https://raw.githubusercontent.com/arturberberyan2001-tech/den-v-kvadrate-updates/main/den-v-kvadrate_1.0.86_x64-setup.exe"
+    }
+  }
+}
